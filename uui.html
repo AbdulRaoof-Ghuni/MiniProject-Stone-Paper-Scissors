@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .top-bar{
+            background-color: #0A0A0A;
+            color: rgb(0, 213, 255);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 10px;
+            font-weight: bold;
+            font-family: "Jelly Donuts";
+        }
+
+        .container{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-top: 25px;
+        }
+
+        .group{
+           margin: 10px;
+        }
+
+        .rock{
+            height: 200px;
+            width: 200px;
+            border-radius: 100px;
+            object-fit: cover;  
+        }
+        .rock:hover{
+            border: 5px solid #0A0A0A;
+            border-radius: 100px;
+        }
+
+        .grip{
+            font-weight: bold;
+            font-size: 25px;
+        }
+
+        .sam{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-top: 15px;
+        }
+
+        .you-container{
+            display: flex;
+            flex-direction: column;
+            row-gap: 10px;
+            margin: 20px;
+        }
+
+        .comp-container{
+            display: flex;
+            flex-direction: column;
+            row-gap: 10px;
+            margin: 20px;
+        }
+
+        .msg-container{
+            text-align: center;
+            margin-top: 5rem;
+        }
+        .msg{
+            display: inline;
+            margin-top: 30px;
+            font-weight: bold;
+            font-size: 35px;
+            background-color: greenyellow;
+            border-radius: 10px;
+            padding: 1rem;
+        }
+
+        #purple{
+            color: plum;
+        }
+
+        #pink{
+            color: #85486e;
+        }
+
+    </style>
+</head>
+<body>
+    <main class="top-bar">
+        <h1 class="game"><span id="pink">Stone</span> <span id="purple">Paper</span> <span>Scissors</span></h1>
+    </main>
+
+    <div class="container">
+    <div class="group">
+        <img src="rock 2.png" class="rock" id="stone">
+    </div>
+
+    <div class="group">
+        <img src="paper 1.png" class="rock" id="paper">
+    </div>
+
+    <div class="group">
+        <img src="scissors 3.png" class="rock" id="Scissors">
+    </div>
+</div>
+
+<div class="sam">
+<div class="you-container">
+    <p class="grip">YOU</p>
+    <p id="userScore" style="font-size: 25px;">0</p>
+</div>
+<div class="comp-container">
+    <p class="grip">Comp</p>
+    <p id="userComp" style="font-size: 25px;">0</p>
+</div>
+</div>
+
+<div class="msg-container">
+    <p class="msg">Play Your move</p>
+</div>
+
+<script src="nnj.js"></script>
+</body>
+</html>
